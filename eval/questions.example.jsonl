@@ -1,0 +1,2 @@
+{"question": "How many days of paid leave do new employees get?", "expected_source": "hr_policy.pdf", "reference": "Replace with the ground-truth answer from your document."}
+{"question": "What is the process for requesting a laptop replacement?", "expected_source": "it_manual.pdf", "reference": "Replace with the ground-truth answer from your document."}
