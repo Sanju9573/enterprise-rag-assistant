@@ -1,0 +1,8 @@
+__pycache__/
+*.pyc
+.env
+chroma_db/
+docs/*
+eval/results*.json
+eval/questions.jsonl
+.pytest_cache/
